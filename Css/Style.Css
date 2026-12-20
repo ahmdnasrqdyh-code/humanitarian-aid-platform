@@ -1,0 +1,553 @@
+/*----------------------------------- الصفحة الاولى الرئيسية------------------------------*/
+
+/* General */
+body {
+    Margin: 0;
+    Font-family: Arial, sans-serif;
+    Background-color: #ffffff;
+    Color: #222222;
+}
+
+.container {
+    Width: 90%;
+    Margin: 0 auto;
+}
+
+.title {
+    Text-align: center;
+    Color: #1976d2;
+    Margin-bottom: 30px;
+}
+
+/* Header */
+.header {
+    Background-color: #222222;
+    Padding: 15px 0;
+    Overflow: hidden;
+}
+
+.nav {
+    Width: 90%;
+    Margin: 0 auto;
+}
+
+.logo {
+    Float: right;
+    Color: #ffffff;
+    Font-size: 22px;
+    Font-weight: bold;
+    Text-decoration: none;
+}
+
+.menu-button {
+    Display: none;
+}
+
+.nav-links {
+    Float: left;
+    List-style-type: none;
+    Margin: 0;
+    Padding: 0;
+}
+
+.nav-links li {
+    Display: inline;
+    Margin-left: 20px;
+}
+
+.nav-links a {
+    Color: #ffffff;
+    Text-decoration: none;
+    Font-size: 16px;
+}
+
+.nav-links a:hover {
+    Color: #ffcc00;
+}
+
+/* Hero */
+.hero {
+    /* Background-color: #1976d2; */
+    background-image: url(../assets/image/صور\ لمخيمات\ الايواء.jpg);
+    Color: #ffffff;
+    Text-align: center;
+    Padding: 80px 20px;
+    Clear: both;
+}
+
+.hero-text h1 {
+    Font-size: 40px;
+    Margin-bottom: 15px;
+}
+
+.hero-text p {
+    Font-size: 20px;
+    Margin-bottom: 30px;
+}
+
+.button {
+    Display: inline-block;
+    Padding: 12px 30px;
+    Margin: 5px;
+    Border-radius: 5px;
+    Text-decoration: none;
+    Font-size: 18px;
+    Cursor: pointer;
+}
+
+.main-button {
+    Background-color: #d32f2f;
+    Color: #ffffff;
+}
+
+.main-button:hover {
+    Background-color: #b71c1c;
+}
+
+.outline-button {
+    Border: 2px solid #ffffff;
+    Color: #ffffff;
+}
+
+.outline-button:hover {
+    Background-color: #ffffff;
+    Color: #1976d2;
+}
+
+/* Media */
+.media {
+    Padding: 50px 0;
+    Overflow: hidden;
+}
+
+.video-box {
+    Float: right;
+    Width: 48%;
+}
+
+.video-box video {
+    Width: 100%;
+    Border-radius: 8px;
+    Box-shadow: 0 4px 8px #cccccc;
+}
+
+
+/* --------------------------------الاسئلة---------------------------- */
+.faq-item {
+    Float: left;
+    Width: 48%;
+}
+
+
+.faq-question {
+    Width: 100%;
+    Text-align: right;
+    box-sizing: border-box;
+    Padding: 15px;
+    Margin-top: 10px;
+    Background-color: #eeeeee;
+    Border: 1px solid #cccccc;
+    Font-size: 16px;
+    Font-weight: bold;
+    Cursor: pointer;
+}
+
+.faq-question:hover {
+    Background-color: #dddddd;
+}
+
+.faq-question span {
+    Color: #0d6efd;
+}
+
+.faq-answer {
+    Display: none;
+    Padding: 15px;
+    Background-color: #ffffff;
+    Border: 1px solid #eeeeee;
+    Line-height: 1.8;
+}
+
+
+/* --------------------------------------المنطة البيضاء-------------------------- */
+/* Steps */
+.steps {
+    Padding: 50px 0;
+}
+
+.steps .card {
+    Width: 31%;
+}
+
+
+/* --------------------------------------- انتهاء تنسيق المنطقة البيضاء-------------------- */
+
+
+/* Footer */
+.footer {
+    Background-color: #222222;
+    Color: #ffffff;
+    Text-align: center;
+    Padding: 25px 0;
+    Clear: both;
+}
+
+/* -------------------------------------------------------------------انواع المساعدات--------------------------------------------------- */
+
+/* Services */
+.services {
+    Padding: 50px 0;
+    Overflow: hidden;
+}
+
+.cards {
+    Overflow: hidden;
+}
+
+.card {
+    Float: right;
+    Width: 22%;
+    Box-sizing: border-box;
+    Margin: 1%;
+    Padding: 25px 10px;
+    Text-align: center;
+    Border: 1px solid #dddddd;
+    Border-radius: 8px;
+    Box-shadow: 0 4px 8px #eeeeee;
+    Background-color: #ffffff;
+}
+
+.card:hover {
+    Border-color: #1976d2;
+}
+
+.card-icon {
+    Font-size: 40px;
+    Margin-bottom: 15px;
+}
+
+.card h3 {
+    Color: #1976d2;
+    Margin-bottom: 10px;
+}
+
+.card p {
+    Color: #555555;
+    Font-size: 15px;
+    Line-height: 1.6;
+}
+
+.status {
+    Display: inline-block;
+    Padding: 5px 15px;
+    Border-radius: 15px;
+    Color: #ffffff;
+    Font-size: 14px;
+    Font-weight: bold;
+}
+
+.available {
+    Background-color: #2e7d32;
+}
+
+.full {
+    Background-color: #ef6c00;
+}
+
+/* ----------------------------------------------------الجدول----------------------------------------- */
+/* Schedule */
+.schedule {
+    Padding: 50px 0;
+    Background-color: #f5f5f5;
+}
+
+.table {
+    Width: 100%;
+    Border-collapse: collapse;
+    Background-color: #ffffff;
+}
+
+.table th {
+    Background-color: #1976d2;
+    Color: #ffffff;
+    Padding: 12px;
+    Border: 1px solid #dddddd;
+}
+
+.table td {
+    Padding: 12px;
+    Border: 1px solid #dddddd;
+    Text-align: center;
+}
+
+
+/* -------------------------------------------صفحة طلب المساعدة ------------------------------------------- */
+
+/* Request Form */
+.request {
+    Padding: 50px 0;
+}
+
+.form {
+    Width: 60%;
+    Margin: 0 auto;
+    Padding: 30px;
+    Border: 1px solid #dddddd;
+    Border-radius: 8px;
+    Box-shadow: 0 4px 8px #eeeeee;
+    Background-color: #ffffff;
+    Box-sizing: border-box;
+}
+
+.form label {
+    Display: block;
+    Margin-top: 15px;
+    Margin-bottom: 5px;
+    Font-weight: bold;
+    Color: #333333;
+}
+
+.form input,
+.form select,
+.form textarea {
+    Width: 100%;
+    Padding: 10px;
+    Border: 1px solid #cccccc;
+    Border-radius: 5px;
+    Box-sizing: border-box;
+    Font-size: 15px;
+    direction: rtl;
+    text-align: right;
+}
+
+.submit-button {
+    Width: 100%;
+    Margin-top: 20px;
+    Padding: 12px;
+    Background-color: #1976d2;
+    Color: #ffffff;
+    Border: none;
+    Border-radius: 5px;
+    Font-size: 16px;
+    Font-weight: bold;
+    Cursor: pointer;
+}
+
+.submit-button:hover {
+    Background-color: #1565c0;
+}
+
+.form-message {
+    Margin-top: 15px;
+    Text-align: center;
+    Font-weight: bold;
+    Color: #2e7d32;
+}
+
+/* ----------------------------------------------صفخة الاتصال ------------------------------------------ */
+
+/* Contact */
+.contact {
+    Padding: 50px 0;
+}
+
+.contact .card {
+    Width: 31%;
+}
+
+/* ----------------------------------------madia qweruy--------------------------------- */
+/* ===============================
+   Media Queries – الجوالات والتابلت
+   =============================== */
+/* ===============================
+   Media Queries
+   =============================== */
+
+/* تابلت */
+@media (max-width: 992px) {
+
+    .container,
+    .nav {
+        Width: 95%;
+    }
+
+    .card {
+        Width: 48%;
+    }
+
+    .steps .card,
+    .contact .card {
+        Width: 48%;
+    }
+
+    .form {
+        Width: 85%;
+    }
+
+    .hero-text h1 {
+        Font-size: 32px;
+    }
+
+
+}
+
+/* جوال */
+@media (max-width: 768px) {
+
+    /* القائمة */
+    .logo {
+        Float: none;
+        Display: block;
+        Text-align: center;
+        Margin-bottom: 10px;
+    }
+
+    .menu-button {
+        Display: block;
+        Width: 100%;
+        Padding: 10px;
+        Background-color: #1976d2;
+        Color: #ffffff;
+        Border: none;
+        Border-radius: 5px;
+        Font-size: 17px;
+        Cursor: pointer;
+    }
+
+    .nav-links {
+        Display: none;
+        Float: none;
+        Clear: both;
+        Text-align: center;
+        Padding-top: 10px;
+    }
+
+    .nav-links.show {
+        Display: block;
+    }
+
+    .nav-links li {
+        Display: block;
+        Margin: 0 0 12px 0;
+    }
+
+    /* القسم الرئيسي */
+    .hero {
+        Padding: 45px 15px;
+    }
+
+    .hero-text h1 {
+        Font-size: 26px;
+        Line-height: 1.5;
+    }
+
+    .hero-text p {
+        Font-size: 17px;
+        Line-height: 1.8;
+    }
+
+    .button {
+        Display: block;
+        Width: 85%;
+        Margin: 10px auto;
+        Box-sizing: border-box;
+    }
+
+    /* الفيديو والأسئلة */
+    .video-box,
+    .faq-item {
+        Float: none;
+        Width: 100%;
+        Margin-bottom: 20px;
+    }
+
+    .faq-question {
+        Font-size: 15px;
+        Line-height: 1.6;
+    }
+
+    /* البطاقات بكل الصفحات */
+    .card,
+    .steps .card,
+    .contact .card {
+        Float: none;
+        Width: 100%;
+        Margin: 0 0 15px 0;
+    }
+
+    /* الجيميل الطويل */
+    .contact .card p,
+    .contact .card a {
+        Word-break: break-all;
+        Overflow-wrap: break-word;
+        Font-size: 15px;
+    }
+
+    /* الجدول */
+    .schedule {
+        Overflow-x: auto;
+    }
+
+    .table th,
+    .table td {
+        Padding: 8px 5px;
+        Font-size: 14px;
+    }
+
+    /* نموذج الطلب */
+    .form {
+        Width: 100%;
+        Padding: 20px 15px;
+    }
+
+    .form input,
+    .form select,
+    .form textarea {
+        Font-size: 16px;
+    }
+
+    .media,
+    .steps,
+    .services,
+    .schedule,
+    .request,
+    .contact {
+        Padding: 35px 0;
+    }
+
+    .title {
+        Font-size: 24px;
+    }
+}
+
+/* جوال صغير */
+@media (max-width: 480px) {
+    .hero-text h1 {
+        Font-size: 22px;
+    }
+
+    .hero-text p {
+        Font-size: 16px;
+    }
+
+    .logo {
+        Font-size: 20px;
+    }
+
+    .card {
+        Padding: 20px 10px;
+    }
+
+    .card-icon {
+        Font-size: 34px;
+    }
+
+    .form {
+        Padding: 15px 10px;
+    }
+
+    .table th,
+    .table td {
+        Font-size: 13px;
+    }
+}
