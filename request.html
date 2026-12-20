@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طلب مساعدة – منصة تنسيق المساعدات الإنسانية</title>
+    <link href=https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css type="text/css"
+        rel="stylesheet">
+    <link href="Css/Style.Css" type="text/css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- <!—Header  -->
+    <header class="header">
+        <nav class="nav">
+            <a class="logo" href="index.html"> <i class="fas fa-hand-holding-heart"></i> منصة المساعدات</a>
+
+            <button id="menuButton" class="menu-button" type="button">☰</button>
+
+            <ul id="navLinks" class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="services.html">أنواع المساعدات</a></li>
+                <li><a href="request.html">طلب مساعدة</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- <!—Request Form  -->
+    <section id="request" class="request">
+        <div class="container">
+            <h2 class="title"> نموذج طلب الساعدة</h2>
+
+            <form id="requestForm" class="form" method="get" action="request.html ">
+                <label for="fullName">الاسم الكامل</label>
+                <input id="fullName" name="fullname" placeholder="اكتب اسمك الكامل">
+
+                <label for="phone">رقم الجوال</label>
+                <input id="phone" name="phone" type="tel" placeholder="اكتب رقم جوالك">
+
+                <label for="familySize">عدد أفراد الأسرة</label>
+                <input id="familySize" name="familySize" type="number" placeholder="مثال: 5">
+
+                <label for="aidType">نوع المساعدة</label>
+                <select id="aidType" name="aidType">
+                    <option value="">اختر نوع المساعدة</option>
+                    <option value="غذائية">مساعدات غذائية</option>
+                    <option value="طبية">مساعدات طبية</option>
+                    <option value="مياه">مياه صالحة للشرب</option>
+                    <option value="إيواء">مواد إيواء</option>
+                </select>
+
+                <label for="message">تفاصيل الطلب</label>
+                <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل احتياجك"></textarea>
+
+                <button class="submit-button" type="submit">إرسال الطلب</button>
+
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- <!—Footer  -->
+    <footer class="footer">
+        <p>&copy; 2026 منصة تنسيق المساعدات الإنسانية. جميع الحقوق محفوظة.</p>
+        <p>نعمل معاً لبناء مستقبل أفضل</p>
+        <p>فلسطين _قطاع غزة</p>
+
+    </footer>
+
+    <script src="Js/main.js"></script>
+</body>
+
+</html>
