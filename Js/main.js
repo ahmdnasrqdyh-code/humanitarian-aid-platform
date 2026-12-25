@@ -109,8 +109,7 @@ var requestForm = document.getElementById('requestForm');
 if (requestForm) {
     requestForm.onsubmit = function (event) {
         //   // منع الصفحة من التحديث عند الإرسال
-        event.preventDefault();                             //        لارسال البيانات في شريط العنوان تظهر او لا
-
+        event.preventDefault();                             //    
 
         //         // قراءة القيم اللي كتبها المستخدم بالحقول
         var fullName = document.getElementById('fullName').value;
@@ -119,48 +118,56 @@ if (requestForm) {
         var aidType = document.getElementById('aidType').value;
         var formMessage = document.getElementById('formMessage');
 
-        if (fullName == '') {
+        if (fullName.trim() == "") {
             formMessage.innerHTML = 'من فضلك اكتب الاسم الكامل';
             formMessage.style.color = 'red';
+
             return false;
         }
 
         if (phone.length != 10 || isNaN(phone)) {
             formMessage.innerHTML = 'رقم الجوال غير صحيح، لازم يكون 10 أرقام';
             formMessage.style.color = 'red';
+
             return false;
         }
 
         if (phone.substring(0, 3) != '059' && phone.substring(0, 3) != '056') {
             formMessage.innerHTML = 'رقم الجوال لازم يبدأ بـ 059 أو 056';
             formMessage.style.color = 'red';
+
             return false;
         }
 
         if (familySize == '' || familySize <= 0) {
             formMessage.innerHTML = 'اكتب عدد أفراد الأسرة بشكل صحيح';
             formMessage.style.color = 'red';
+
             return false;
         }
 
         if (aidType == '') {
             formMessage.innerHTML = 'اختر نوع المساعدة أولًا';
             formMessage.style.color = 'red';
+
             return false;
         }
         //  واذا الاثنين ممتلاءات زي هيك بحط aidType == 'إيواء||aidType == 'مياهء'
         if (aidType == 'إيواء') {
             formMessage.innerHTML = 'عذرًا، مخزون مواد الإيواء ممتلئ حاليًا، جرّب نوع مساعدة آخر أو حاول لاحقًا';
             formMessage.style.color = 'red';
+
             return false;
         }
 
         formMessage.innerHTML = 'تم استلام طلبك بنجاح يا ' + fullName + '، سيتم التواصل معك على رقم ' + phone;
         formMessage.style.color = 'green';
+        requestForm.reset();            // تفريغ الحقول بعد الإرسال
         return false;
+
         // تفريغ الحقول بعد الإرسال
-        requestform.reset();
-        return true;
+
+
     };
 }
 
